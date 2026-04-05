@@ -1,1 +1,2 @@
 Content of file 1
+Work in progress - not ready for commit
